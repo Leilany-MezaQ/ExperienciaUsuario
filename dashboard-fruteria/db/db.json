@@ -1,0 +1,149 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Manzana",
+      "stock": 28,
+      "createdAt": "2026-02-01",
+      "expiration": "2026-02-11"
+    },
+    {
+      "id": "2",
+      "name": "Plátano",
+      "stock": 40,
+      "createdAt": "2026-02-01",
+      "expiration": "2026-03-14"
+    },
+    {
+      "id": "3",
+      "name": "Naranja",
+      "stock": 64,
+      "createdAt": "2026-02-02",
+      "expiration": "2026-02-04"
+    },
+    {
+      "id": "4",
+      "name": "Pera",
+      "stock": 30,
+      "createdAt": "2026-02-03",
+      "expiration": "2026-02-15"
+    },
+    {
+      "id": "5",
+      "name": "Uva",
+      "stock": 25,
+      "createdAt": "2026-02-03",
+      "expiration": "2026-02-08"
+    },
+    {
+      "id": "6",
+      "name": "Mango",
+      "stock": 20,
+      "createdAt": "2026-02-04",
+      "expiration": "2026-02-12"
+    },
+    {
+      "id": "7",
+      "name": "Fresa",
+      "stock": 18,
+      "createdAt": "2026-02-04",
+      "expiration": "2026-02-05"
+    },
+    {
+      "id": "8",
+      "name": "Sandía",
+      "stock": 10,
+      "createdAt": "2026-02-05",
+      "expiration": "2026-02-25"
+    },
+    {
+      "id": "9",
+      "name": "Melón",
+      "stock": 12,
+      "createdAt": "2026-02-05",
+      "expiration": "2026-02-22"
+    },
+    {
+      "id": "10",
+      "name": "Kiwi",
+      "stock": 22,
+      "createdAt": "2026-02-06",
+      "expiration": "2026-02-18"
+    },
+    {
+      "id": "11",
+      "name": "Papaya",
+      "stock": 14,
+      "createdAt": "2026-02-06",
+      "expiration": "2026-02-14"
+    },
+    {
+      "id": "12",
+      "name": "Durazno",
+      "stock": 28,
+      "createdAt": "2026-02-07",
+      "expiration": "2026-02-17"
+    },
+    {
+      "id": "13",
+      "name": "Ciruela",
+      "stock": 26,
+      "createdAt": "2026-02-07",
+      "expiration": "2026-02-19"
+    },
+    {
+      "id": "14",
+      "name": "Piña",
+      "stock": 16,
+      "createdAt": "2026-02-08",
+      "expiration": "2026-02-28"
+    },
+    {
+      "id": "15",
+      "name": "Granada",
+      "stock": 8,
+      "createdAt": "2026-02-08",
+      "expiration": "2026-02-09"
+    }
+  ],
+  "entries": [
+    {
+      "id": "ff04",
+      "productId": "1",
+      "qty": 4,
+      "date": "2026-02-04T06:26:18.155Z"
+    },
+    {
+      "id": "db01",
+      "productId": "1",
+      "qty": 4,
+      "date": "2026-02-04T06:27:48.786Z"
+    },
+    {
+      "id": "7f89",
+      "productId": "3",
+      "qty": 4,
+      "date": "2026-02-04T06:48:45.636Z"
+    }
+  ],
+  "exits": [
+    {
+      "id": "d84f",
+      "productId": "1",
+      "qty": 4,
+      "date": "2026-02-04T06:27:20.543Z"
+    },
+    {
+      "id": "8d76",
+      "productId": "1",
+      "qty": 4,
+      "date": "2026-02-04T06:27:37.595Z"
+    },
+    {
+      "id": "7f56",
+      "productId": "1",
+      "qty": 2,
+      "date": "2026-02-04T07:50:24.125Z"
+    }
+  ]
+}
